@@ -56,11 +56,17 @@
     font-weight: var(--primitive-weight-medium);
     color: var(--theme-text-secondary);
     text-decoration: none;
+    white-space: nowrap;
     transition:
       background-color var(--primitive-duration-fast) var(--primitive-easing-standard),
       color var(--primitive-duration-fast) var(--primitive-easing-standard);
 
     &:hover {
+      background-color: var(--theme-bg-subtle);
+      color: var(--theme-text-primary);
+    }
+
+    &:active {
       background-color: var(--theme-bg-subtle);
       color: var(--theme-text-primary);
     }
@@ -112,9 +118,10 @@
     font-size: var(--primitive-text-xs);
     font-weight: var(--primitive-weight-medium);
     text-decoration: none;
+    white-space: nowrap;
     cursor: pointer;
 
-    &:is([aria-current="page"], :hover) {
+    &:is([aria-current="page"], :hover, :active) {
       color: var(--theme-accent);
       background-color: var(--theme-accent-subtle);
     }

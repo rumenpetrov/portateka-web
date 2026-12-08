@@ -1,3 +1,4 @@
+import { clsx } from "clsx";
 import { Field } from "../Field";
 import { formControlStyles } from "../FormControl";
 import styles from "./Input.module.css";
@@ -24,7 +25,14 @@ export function Input({
     >
       {(controlProps) => (
         <div className={styles.wrap}>
-          <input className={formControlStyles.control} {...controlProps} {...rest} />
+          <input
+            className={clsx(
+              formControlStyles.control,
+              endAdornment && styles.hasEndAdornment,
+            )}
+            {...controlProps}
+            {...rest}
+          />
           {endAdornment ? (
             <div className={styles.endAdornment}>{endAdornment}</div>
           ) : null}

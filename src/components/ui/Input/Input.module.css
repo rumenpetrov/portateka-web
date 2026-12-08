@@ -6,6 +6,10 @@
     inline-size: 100%;
   }
 
+  .hasEndAdornment {
+    padding-inline-end: 3rem;
+  }
+
   .endAdornment {
     position: absolute;
     inset-inline-end: var(--primitive-space-2);

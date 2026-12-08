@@ -9,7 +9,7 @@
     inline-size: 100%;
     box-sizing: border-box;
     border-radius: var(--primitive-radius-md);
-    border: 1px solid var(--theme-border-Control);
+    border: 1px solid var(--theme-border-control);
     background-color: var(--theme-bg-surface);
     color: var(--theme-text-primary);
     transition: border-color var(--primitive-duration-fast) var(--primitive-easing-standard);

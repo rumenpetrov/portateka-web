@@ -104,7 +104,7 @@
     /* Borders (meeting 3:1 non-text contrast on interactive controls) */
     --theme-border-subtle: light-dark(var(--primitive-neutral-200), var(--primitive-neutral-800));
     --theme-border-default: light-dark(var(--primitive-neutral-300), var(--primitive-neutral-700));
-    --theme-border-Control: light-dark(var(--primitive-neutral-500), var(--primitive-neutral-400));
+    --theme-border-control: light-dark(var(--primitive-neutral-500), var(--primitive-neutral-400));
 
     /* Brand & Interactive */
     --theme-accent: light-dark(var(--primitive-brand-600), var(--primitive-brand-400));
@@ -135,8 +135,9 @@
 
     /* Scrollbars & Native Controls */
     --theme-scrollbar-track: var(--theme-bg-subtle);
-    --theme-scrollbar-thumb: var(--theme-border-Control);
+    --theme-scrollbar-thumb: var(--theme-border-control);
     accent-color: var(--theme-accent);
+    caret-color: var(--theme-accent);
     scrollbar-color: var(--theme-scrollbar-thumb) var(--theme-scrollbar-track);
     scrollbar-gutter: stable;
   }
@@ -147,6 +148,7 @@
   body {
     margin: 0;
     padding: 0;
+    overflow-x: clip;
     background-color: var(--theme-bg-canvas);
     color: var(--theme-text-primary);
     font-family: var(--primitive-font-sans);
@@ -200,7 +202,7 @@
   @media (forced-colors: active) {
     :root {
       --theme-border-default: CanvasText;
-      --theme-border-Control: ButtonText;
+      --theme-border-control: ButtonText;
     }
   }
 }
