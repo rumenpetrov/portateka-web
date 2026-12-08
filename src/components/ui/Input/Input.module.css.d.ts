@@ -7,16 +7,19 @@
  */
 
 declare const wrap: string;
+declare const hasEndAdornment: string;
 declare const endAdornment: string;
 
 export {
 	wrap,
+	hasEndAdornment,
 	endAdornment
 };
 
 declare const __default_export__: {
 	wrap: typeof wrap;
+	hasEndAdornment: typeof hasEndAdornment;
 	endAdornment: typeof endAdornment;
 };
 export default __default_export__;
-//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiSW5wdXQubW9kdWxlLmNzcy5kLnRzIiwic291cmNlcyI6WyJJbnB1dC5tb2R1bGUuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7Ozs7Ozs7O2NBQ0U7Y0FPQTs7O0NBUEE7Q0FPQTs7OztDQVBBO0NBT0E7OyJ9
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiSW5wdXQubW9kdWxlLmNzcy5kLnRzIiwic291cmNlcyI6WyJJbnB1dC5tb2R1bGUuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7Ozs7Ozs7O2NBQ0U7Y0FPQTtjQUlBOzs7Q0FYQTtDQU9BO0NBSUE7Ozs7Q0FYQTtDQU9BO0NBSUE7OyJ9

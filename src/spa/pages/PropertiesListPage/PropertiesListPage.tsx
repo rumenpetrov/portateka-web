@@ -7,7 +7,6 @@ import {
   PropertyCard,
   PropertyCardSkeleton,
 } from "@/components/features/properties/PropertyCard";
-import { useNotifications } from "@/notifications/NotificationProvider";
 import {
   Button,
   EmptyState,
@@ -27,7 +26,6 @@ const SKELETON_CARD_KEYS = [0, 1, 2] as const;
 
 export function PropertiesListPage() {
   const { localizePath, t, translateApiError } = useI18n();
-  const { notifySuccess } = useNotifications();
   const [searchParams, setSearchParams] = useSearchParams();
   const page = parsePageParam(searchParams.get("page"));
 
@@ -99,7 +97,6 @@ export function PropertiesListPage() {
       await updateMeMutation.mutateAsync({
         preferredPropertyId: nextPreferred ? propertyId : null,
       });
-      notifySuccess(t.properties.preferredUpdatedNotification);
     } finally {
       setUpdatingPropertyId(null);
     }

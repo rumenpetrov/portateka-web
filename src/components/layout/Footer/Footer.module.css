@@ -36,6 +36,7 @@
     font: inherit;
     font-size: var(--primitive-text-xs);
     font-weight: var(--primitive-weight-medium);
+    white-space: nowrap;
     cursor: pointer;
     transition:
       background-color var(--primitive-duration-fast) var(--primitive-easing-standard),
@@ -47,6 +48,11 @@
     }
 
     &:hover:not([aria-disabled="true"]) {
+      background-color: var(--theme-bg-subtle);
+      color: var(--theme-text-primary);
+    }
+
+    &:active:not([aria-disabled="true"]) {
       background-color: var(--theme-bg-subtle);
       color: var(--theme-text-primary);
     }

@@ -59,7 +59,7 @@ export const bgBG: TranslationDictionary = {
   app: {
     name: "Портатека",
     tagline: "Управление на имотно портфолио",
-    betaBadge: "БЕТА",
+    betaBadge: "Бета",
   },
   home: {
     title: "Добре дошли в Портатека",

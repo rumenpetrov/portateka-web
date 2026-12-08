@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import {
   Alert,
-  Badge,
   Card,
   CardContent,
   CardHeader,
@@ -9,7 +8,6 @@ import {
   Text,
 } from "@/components/ui";
 import type { TranslationDictionary } from "@/i18n/types";
-import styles from "./WelcomeBetaCard.module.css";
 
 export interface WelcomeBetaCardProps {
   t: TranslationDictionary;
@@ -20,19 +18,12 @@ export function WelcomeBetaCard({ t, children }: WelcomeBetaCardProps) {
   return (
     <Card>
       <CardHeader>
-        <div>
-          <div className={styles.headerBadge}>
-            <Badge variant="warning" solid>
-              {t.app.betaBadge}
-            </Badge>
-          </div>
-          <Flex direction="column" gap={1}>
-            <Text variant="page-title">{t.home.title}</Text>
-            <Text variant="subtitle" tone="secondary">
-              {t.home.subtitle}
-            </Text>
-          </Flex>
-        </div>
+        <Flex direction="column" gap={1}>
+          <Text variant="page-title">{t.home.title}</Text>
+          <Text variant="subtitle" tone="secondary">
+            {t.home.subtitle}
+          </Text>
+        </Flex>
       </CardHeader>
 
       <CardContent>

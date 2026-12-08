@@ -96,7 +96,7 @@ export function PropertyCard({
         <Button
           as={Link}
           to={detailPath}
-          variant="primary"
+          variant="secondary"
           size="sm"
         >
           <span>{t.properties.viewDetailsButton}</span>

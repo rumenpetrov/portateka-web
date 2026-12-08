@@ -8,6 +8,6 @@
   .notes {
     margin-block-start: var(--primitive-space-3);
     padding-block-start: var(--primitive-space-2);
-    border-block-start: 1px dashed var(--theme-border-subtle);
+    border-block-start: 1px solid var(--theme-border-subtle);
   }
 }

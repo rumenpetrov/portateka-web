@@ -169,7 +169,6 @@ export function PropertyDetailPage() {
     await updateMeMutation.mutateAsync({
       preferredPropertyId: isPreferred ? null : property.id,
     });
-    notifySuccess(t.properties.preferredUpdatedNotification);
   };
 
   const handleConfirmDelete = async () => {
@@ -197,10 +196,14 @@ export function PropertyDetailPage() {
 
           <Text variant="page-title">{property.name}</Text>
 
-          <Text variant="caption" tone="muted">
-            {t.properties.createdAtLabel}: {formatDate(property.createdAt)} ·{" "}
-            {t.properties.updatedAtLabel}: {formatDate(property.updatedAt)}
-          </Text>
+          <Flex wrap gap={3}>
+            <Text as="span" variant="caption" tone="muted">
+              {t.properties.createdAtLabel}: {formatDate(property.createdAt)}
+            </Text>
+            <Text as="span" variant="caption" tone="muted">
+              {t.properties.updatedAtLabel}: {formatDate(property.updatedAt)}
+            </Text>
+          </Flex>
         </Flex>
 
         <Flex wrap gap={2}>

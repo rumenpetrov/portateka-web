@@ -6,7 +6,7 @@
     color: var(--theme-text-primary);
     box-shadow: var(--theme-shadow-md);
     padding: var(--primitive-space-6);
-    max-inline-size: min(28rem, calc(100vw - 2rem));
+    max-inline-size: min(28rem, calc(100% - 2rem));
     inline-size: 100%;
     box-sizing: border-box;
   }

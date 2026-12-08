@@ -2,7 +2,7 @@
   .btn {
     --btn-bg: var(--theme-bg-surface);
     --btn-fg: var(--theme-text-primary);
-    --btn-border: var(--theme-border-Control);
+    --btn-border: var(--theme-border-control);
 
     display: inline-flex;
     align-items: center;
@@ -20,11 +20,13 @@
     color: var(--btn-fg);
     cursor: pointer;
     text-decoration: none;
+    white-space: nowrap;
     box-sizing: border-box;
     transition:
       background-color var(--primitive-duration-fast) var(--primitive-easing-standard),
       border-color var(--primitive-duration-fast) var(--primitive-easing-standard),
-      color var(--primitive-duration-fast) var(--primitive-easing-standard);
+      color var(--primitive-duration-fast) var(--primitive-easing-standard),
+      transform var(--primitive-duration-fast) var(--primitive-easing-standard);
 
     @media (pointer: coarse) {
       min-block-size: 3rem;
@@ -33,6 +35,18 @@
     &:hover:not(:disabled) {
       background-color: var(--theme-bg-subtle);
       color: var(--btn-fg);
+    }
+
+    &:active:not(:disabled, [aria-disabled="true"]) {
+      transform: translateY(1px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      transition: none;
+
+      &:active:not(:disabled, [aria-disabled="true"]) {
+        transform: none;
+      }
     }
 
     &:disabled {

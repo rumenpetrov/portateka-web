@@ -60,7 +60,7 @@ export const enUS: TranslationDictionary = {
   app: {
     name: "Portateka",
     tagline: "Property Portfolio Management",
-    betaBadge: "BETA",
+    betaBadge: "Beta",
   },
   home: {
     title: "Welcome to Portateka",

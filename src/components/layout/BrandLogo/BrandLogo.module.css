@@ -28,16 +28,15 @@
   .badge {
     display: inline-flex;
     align-items: center;
-    align-self: flex-start;
-    padding-block: 0.1rem;
-    padding-inline: 0.35rem;
+    align-self: center;
+    padding-block: 0.125rem;
+    padding-inline: 0.4rem;
     border-radius: var(--primitive-radius-pill);
-    font-size: 0.625rem;
-    font-weight: var(--primitive-weight-bold);
-    letter-spacing: 0.04em;
+    font-size: var(--primitive-text-xs);
+    font-weight: var(--primitive-weight-semibold);
     line-height: 1;
-    background-color: var(--theme-warning);
-    color: contrast-color(var(--theme-warning));
-    transform: translateY(-0.1rem);
+    background-color: var(--theme-warning-subtle);
+    color: var(--theme-warning);
+    border: 1px solid oklch(from var(--theme-warning) l c h / 0.35);
   }
 }

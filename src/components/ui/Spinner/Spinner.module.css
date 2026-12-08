@@ -7,6 +7,11 @@
     border-inline-end-color: transparent;
     border-radius: var(--primitive-radius-pill);
     animation: spin 0.7s linear infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+      opacity: 0.75;
+    }
   }
 
   @keyframes spin {

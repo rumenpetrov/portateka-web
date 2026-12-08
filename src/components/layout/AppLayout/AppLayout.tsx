@@ -41,7 +41,6 @@ export function AppLayout() {
               </NavLink>
               <NavLink
                 to={localizePath("/properties")}
-                end
                 className={styles.desktopNavItem}
               >
                 <Building2 aria-hidden="true" size={16} />
@@ -85,7 +84,6 @@ export function AppLayout() {
         </NavLink>
         <NavLink
           to={localizePath("/properties")}
-          end
           className={styles.bottomNavItem}
         >
           <Building2 aria-hidden="true" size={20} />
